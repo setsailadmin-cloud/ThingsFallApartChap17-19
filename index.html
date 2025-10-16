@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Things Fall Apart - Chapters 17-19 Study Questions</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f7f4;
+            color: #333;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            background: linear-gradient(135deg, #8b4513, #d2691e);
+            color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2.2em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header h2 {
+            margin: 10px 0 0 0;
+            font-size: 1.3em;
+            opacity: 0.9;
+        }
+
+        .category {
+            margin-bottom: 35px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .category-header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: white;
+            padding: 20px;
+            font-size: 1.4em;
+            font-weight: bold;
+        }
+
+        .question-item {
+            border-bottom: 1px solid #eee;
+        }
+
+        .question-item:last-child {
+            border-bottom: none;
+        }
+
+        .question {
+            padding: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border-left: 4px solid transparent;
+        }
+
+        .question:hover {
+            background-color: #f8f9fa;
+            border-left-color: #3498db;
+        }
+
+        .question.active {
+            background-color: #e8f4f8;
+            border-left-color: #2980b9;
+        }
+
+        .question-number {
+            font-weight: bold;
+            color: #2980b9;
+            margin-right: 10px;
+        }
+
+        .question-text {
+            font-size: 1.1em;
+            color: #2c3e50;
+        }
+
+        .chapter-tag {
+            display: inline-block;
+            background-color: #e8f4f8;
+            color: #2980b9;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.85em;
+            font-weight: bold;
+            margin-left: 8px;
+        }
+
+        .answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            background-color: #f8f9fa;
+            border-top: 1px solid #e9ecef;
+        }
+
+        .answer.show {
+            max-height: 1000px;
+            padding: 20px;
+        }
+
+        .answer-content {
+            font-style: italic;
+            color: #495057;
+            line-height: 1.7;
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #28a745;
+        }
+
+        .click-hint {
+            text-align: center;
+            color: #6c757d;
+            font-size: 0.9em;
+            margin: 20px 0;
+            font-style: italic;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .category-header {
+                font-size: 1.2em;
+                padding: 15px;
+            }
+            
+            .question {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Things Fall Apart</h1>
+        <h2>Chapters 17-19 Study Questions</h2>
+    </div>
+
+    <div class="click-hint">
+        📚 Click on any question to reveal the answer
+    </div>
+
+    <div class="category">
+        <div class="category-header">
+            📖 Reading Comprehension & Cultural Analysis
+        </div>
+        
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">What do the missionaries ask of the village? What do the leaders of the village grant the men? How does this backfire? <span class="chapter-tag">Chapter 17</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    The missionaries ask the village for a plot of land to build their church. The leaders grant them a piece of land in the Evil Forest because they believe that it will take care of the problem of the men's being in their village. It backfires because the white men are able to survive in the forest, thus lending credence to the power of the white man's God.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">What prevents Nwoye from attending church the first Sunday it is open? What does this illustrate about the power of superstition? <span class="chapter-tag">Chapter 17</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    Nwoye is afraid because the church is on the edge of the Evil Forest. He believes that the forest will kill him. The narrator relates a belief that the spirits will allow a man to defy them rather than punish him right away. This illustrates that, while Nwoye has been questioning his culture's traditions for some time, his superstitious fear is still very powerful.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">Whom do the missionaries allow to join their church? What is unusual about this? <span class="chapter-tag">Chapter 17</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    The villagers allow Nneka to join the church. This is unusual is because she is a woman and because she has delivered four sets of twins. She is shunned among her people, so they are not upset when she joins the church.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">What does the narrator suggest has arrived along with the new religion? <span class="chapter-tag">Chapter 18</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    There are stories that the missionaries' new religion includes a system of justice to protect converts.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">Why do the missionaries insist that the outcasts shave their heads? <span class="chapter-tag">Chapter 18</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    There are two main reasons. First, the dirty and tangled hair represents the osu's previous status as outcast under the old (heathen) religious system. As converted Christians, they are no longer outcasts. Second, the osu's shaving their heads will prove that the old gods do not have power. The osu will not die when the mark of their outcast status is removed.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">In what two, almost contradictory, ways is Okoli's death significant? <span class="chapter-tag">Chapter 18</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    Okoli's death seems, on the one hand, to give some credibility back to the old religion. Okoli, an osu convert, committed the blasphemy of killing a royal python, and the clan believes that gods have punished him. On the other hand, it is with Okoli's death that the clan decides it does not need to harass the members of the new church, and this leniency is probably what allows the church to survive.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">What do we learn about Okonkwo in the opening paragraphs of this chapter? <span class="chapter-tag">Chapter 19</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    Okonkwo has prospered in his motherland. He has been active in community affairs. He has maintained his wealth, and he has had more children. Yet he considers the seven years of his exile to be "wasted and weary years." The narrator says that Okonkwo "regretted every day of his exile." In short, Okonkwo has not learned a thing or grown at all as a character from anything he has experienced.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="category">
+        <div class="category-header">
+            🧠 Character Analysis
+        </div>
+        
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">How does Okonkwo react when he learns that Nwoye has been at the church? Why do he and Nwoye no longer talk? <span class="chapter-tag">Chapter 17</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    Okonkwo becomes so angry that he grabs Nwoye by his neck. His reaction to Nwoye emphasizes Okonkwo's fiery temper and illustrates that despite all of the trials that he has experienced he has not learned to control it. Ultimately, Okonkwo cannot accept that Nwoye is refusing the traditions of his tribe. "Now that he had time to think of it, his son's crime stood out in its stark enormity. To abandon the gods of one's father and go about with a lot of effeminate men clucking like old hens was the very depth of abomination."
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">Part two of the novel relates much of what happens to the clan as a unit rather than just to Okonkwo. How does the reader know that Okonkwo is still the same man who came to the village after being banned from his fatherland? <span class="chapter-tag">Chapter 18</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    The reader knows that Okonkwo is still the same man because of the way he reacts in various situations that plague him. For example, when he first learns about the white men coming into the village, he wants to fight. When he discovers that Nwoye is going to the church, he physically attacks them. When someone in the new church kills a python, he wants to fight the church. His immediate reaction is always violence.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">What do the names of the children that are born to Okonkwo during his exile symbolize about how he really feels about living in his motherland? How do the names of his children illustrate Okonkwo's personality? <span class="chapter-tag">Chapter 19</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    Okonkwo's first child is named Nneka, meaning "Mother is Supreme." However, he only uses this name because he feels a polite obligation to do so. The second child is named Nwofia meaning "Begotten in the Wilderness." The second name represents how Okonkwo really feels about living in his motherland. The naming of these children is representative of Okonkwo's actions throughout the novel. Okonkwo's initial motivation is consistently appearance—he does not want to appear weak; he does not want to appear lazy. He does not want to appear ungrateful or despondent. He hides his emotions. The second explanation for Okonkwo's actions usually reflects his true feelings.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="category">
+        <div class="category-header">
+            ✨ Literary Analysis
+        </div>
+        
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">At the end of the chapter, what metaphor does Achebe use to illustrate Okonkwo's belief about his son? <span class="chapter-tag">Chapter 17</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    "Living fire begets cold, impotent ash."
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="category">
+        <div class="category-header">
+            🌍 Themes & Foreshadowing
+        </div>
+        
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">Explain the significance of the final speech in the chapter. What does it foreshadow for Part Three of the novel? <span class="chapter-tag">Chapter 19</span></span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    The speech is significant because one of the oldest men in Mbanta is warning Okonkwo about the future. He tells Okonkwo that he fears for the younger generation becauseir does not understand what it means to function as a whole. The old man condemns the new religion because it is tearing the clan apart. This speech is interesting because it comes in the middle of a celebration. Achebe includes this foreboding speech in this unexpected context, so the reader should take the words of the man very seriously. This speech could foreshadow the ultimate demise of the clan.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleAnswer(questionElement) {
+            const answer = questionElement.nextElementSibling;
+            const isCurrentlyOpen = answer.classList.contains('show');
+            
+            if (isCurrentlyOpen) {
+                answer.classList.remove('show');
+                questionElement.classList.remove('active');
+            } else {
+                answer.classList.add('show');
+                questionElement.classList.add('active');
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.question').forEach(question => {
+                question.addEventListener('click', function() {
+                    setTimeout(() => {
+                        this.scrollIntoView({ 
+                            behavior: 'smooth', 
+                            block: 'nearest' 
+                        });
+                    }, 200);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
